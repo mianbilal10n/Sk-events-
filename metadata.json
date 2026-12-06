@@ -1,0 +1,6 @@
+{
+  "name": "SK Events",
+  "description": "Luxury wedding planning, event management, and bespoke stage & floral decor studio in Lahore, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
